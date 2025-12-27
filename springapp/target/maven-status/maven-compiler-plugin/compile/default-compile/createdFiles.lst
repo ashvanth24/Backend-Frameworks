@@ -1,0 +1,4 @@
+com/examly/springapp/model/Membership.class
+com/examly/springapp/repository/PaymentRepository.class
+com/examly/springapp/model/Member.class
+com/examly/springapp/model/Payment.class
